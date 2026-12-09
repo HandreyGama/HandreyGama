@@ -70,7 +70,7 @@ Consumindo a api do JsonPlaceHolder
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
 ## Minhas estatisticas
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HandreyGama)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=HandreyGama)](https://github.com/stats-organization/github-stats-extended)
 
 
 ## 📫 Contato
