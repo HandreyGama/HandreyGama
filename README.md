@@ -71,7 +71,7 @@ Consumindo a api do JsonPlaceHolder
 
 ## Minhas estatisticas
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=HandreyGama)](https://github.com/stats-organization/github-stats-extended)
-<img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HandreyGamai&layout=compact&langs_count=7&theme=dracula"/>
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=HandreyGama)](https://github.com/stats-organization/github-stats-extended)
 
 
 ## 📫 Contato
