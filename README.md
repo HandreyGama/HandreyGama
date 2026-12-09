@@ -98,6 +98,18 @@ I'm a developer who likes to understand technology below the surface. I'm especi
       </a>
     </td>
   </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/HandreyGama/pykvision">
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=HandreyGama&repo=pykvision&bg_color=171321&title_color=B18CFF&text_color=E5DFF2&icon_color=FF9B54&border_color=393044&border_radius=12&show_icons=true" alt="pykvision" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/HandreyGama/boraler">
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=HandreyGama&repo=boraler&bg_color=171321&title_color=B18CFF&text_color=E5DFF2&icon_color=FF9B54&border_color=393044&border_radius=12&show_icons=true" alt="boraler" />
+      </a>
+    </td>
+  </tr>
 </table>
 
 [![All repositories](https://img.shields.io/badge/See%20all%20repositories-1a1325?style=for-the-badge&logo=github&logoColor=white&labelColor=8b5cf6&color=1a1325)](https://github.com/HandreyGama?tab=repositories)
