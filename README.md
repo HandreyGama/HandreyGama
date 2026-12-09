@@ -27,7 +27,7 @@ Hi, I'm **Handrey**, a developer who enjoys taking things apart to see how they 
 
 **Languages & tools**
 
-[![Skills](https://skillicons.dev/icons?i=java,js,ts,py,html,css,linux,git,docker&theme=dark&perline=9)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=js,ts,py,html,css,linux,git,docker&theme=dark&perline=9)](https://skillicons.dev)
 
 **Frameworks & platforms**
 
@@ -35,7 +35,6 @@ Hi, I'm **Handrey**, a developer who enjoys taking things apart to see how they 
 ![Node.js](https://img.shields.io/badge/Node.js-1a1325?style=for-the-badge&logo=nodedotjs&logoColor=339933)
 ![React](https://img.shields.io/badge/React-1a1325?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1a1325?style=for-the-badge&logo=springboot&logoColor=6DB33F)
-![JavaFX](https://img.shields.io/badge/JavaFX-1a1325?style=for-the-badge&logo=openjdk&logoColor=f97316)
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-1a1325?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
 
 ---
