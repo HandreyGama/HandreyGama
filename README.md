@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=B18CFF&center=true&vCenter=true&width=620&lines=I+like+to+understand+how+things+really+work;Security+%C2%B7+Linux+%C2%B7+Computer+Architecture;I+learn+by+building)](https://github.com/HandreyGama)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-handreygamaportifolio.vercel.app-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1325)](https://handreygamaportifolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-handreygamaportifolio-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1325)](https://portifolio-three-pearl-85.vercel.app)
 [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-f97316?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1325)](mailto:handreygama.profissional@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Handrey%20Gama-8b5cf6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1325)](https://www.linkedin.com/in/handreygama/)
 [![Followers](https://img.shields.io/github/followers/HandreyGama?style=for-the-badge&logo=github&logoColor=white&color=f97316&labelColor=1a1325)](https://github.com/HandreyGama?tab=followers)
@@ -159,7 +159,7 @@ I'm open to conversations about projects, collaboration and opportunities.
 
 [![Email](https://img.shields.io/badge/handreygama.profissional%40gmail.com-1a1325?style=for-the-badge&logo=gmail&logoColor=f97316)](mailto:handreygama.profissional@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Handrey%20Gama-1a1325?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/handreygama/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1a1325?style=for-the-badge&logo=vercel&logoColor=8b5cf6)](https://handreygamaportifolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1a1325?style=for-the-badge&logo=vercel&logoColor=8b5cf6)](https://portifolio-three-pearl-85.vercel.app)
 [![GitHub](https://img.shields.io/badge/HandreyGama-1a1325?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HandreyGama)
 
 <br>
